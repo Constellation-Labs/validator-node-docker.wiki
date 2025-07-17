@@ -71,6 +71,7 @@ cp .env.example .env
 ```
 
 Then, edit the .env file and make sure to:
+* 🌐 Set your node IP (NODE_IP=)
 * 🔑 Set your keystore credentials:
   * *_CL_KEYSTORE
   * *_CL_KEYALIAS
@@ -102,3 +103,9 @@ docker-compose down && docker-compose pull && docker-compose up -d && docker-com
 This command ensures your node is running the latest version and provides real-time logs after startup.
 
 If everything is set up correctly, you should see your node joining the network and transitioning to the Ready state in the logs.
+
+## 📁 .env Examples
+
+Below is a reference to example `.env` configurations for available metagraph node operators:
+
+- [Pacaswap Node Operator `.env` Template](https://github.com/Constellation-Labs/pacaswap-metagraph/wiki/Pacaswap-node-operador-.env-template)

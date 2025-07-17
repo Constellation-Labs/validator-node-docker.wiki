@@ -70,7 +70,7 @@ This step is critical. Create a `.env` file using the `.env.example` as a templa
 cp .env.example .env
 ```
 
-Then, edit the .env file and make sure to:
+Then, edit the .env file and make sure to (you can use nano to edit: `nano .env`):
 * 🌐 Set your node IP (NODE_IP=)
 * 🔑 Set your keystore credentials:
   * *_CL_KEYSTORE

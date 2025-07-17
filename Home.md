@@ -1,1 +1,1 @@
-Welcome to the validator-node-docker wiki!
+[Running Validator Node](https://github.com/Constellation-Labs/validator-node-docker/wiki/Running-a-Metagraph-Validator-Node)

@@ -66,6 +66,7 @@ If you’re using a different metagraph, update the image tag in the docker-comp
 ### 4. Create Your .env File
 
 **Option 1: Quick Setup (Recommended)**
+
 Run the interactive setup wizard to configure your environment:
 
 ```bash
@@ -81,6 +82,7 @@ The setup wizard will guide you through:
 * Automatic `.env` file generation
 
 **Option 2: Manual Configuration**
+
 If you prefer manual setup, create a `.env` file in the root directory with necessary ports, credentials, node info, and optional seedlist settings:
 ```bash
 NODE_IP=0.0.0.0

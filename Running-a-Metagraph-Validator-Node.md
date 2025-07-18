@@ -65,25 +65,43 @@ If you’re using a different metagraph, update the image tag in the docker-comp
 
 ### 4. Create Your .env File
 
-This step is critical. Create a `.env` file using the `.env.example` as a template:
-```bash
-cp .env.example .env
-```
+**Option 1: Quick Setup (Recommended)**
+Run the interactive setup wizard to configure your environment:
 
-Then, edit the .env file and make sure to (you can use nano to edit: `nano .env`):
-* 🌐 Set your node IP (NODE_IP=)
-* 🔑 Set your keystore credentials:
-  * *_CL_KEYSTORE
-  * *_CL_KEYALIAS
-  * *_CL_PASSWORD
-* 🌐 Provide source node details (IP, peer ID, ports)
-* 🧬 Set the Metagraph ID and layers to run:
-  * Example for single layer: LAYERS_TO_RUN=ML0
-  * Example for multiple: LAYERS_TO_RUN=ML0,CL1,DL1
-* 🌍 Configure the network environment and node information
-* 📥 If using external seedlists or allowance lists, provide their:
-  * URLs (*_SEEDLIST_URL, *_ALLOWANCE_LIST_URL)
-  * Filenames (*_SEEDLIST_NAME, *_ALLOWANCE_LIST_NAME)
+```bash
+chmod +x setup.sh
+./setup.sh
+```
+The setup wizard will guide you through:
+
+* Environment selection (testnet/integrationnet/mainnet)
+* Network configuration (IP addresses, ports)
+* Credential setup (peer IDs, keystore configuration)
+* Optional features (seedlist, allowance list)
+* Automatic `.env` file generation
+
+**Option 2: Manual Configuration**
+If you prefer manual setup, create a `.env` file in the root directory with necessary ports, credentials, node info, and optional seedlist settings:
+```bash
+NODE_IP=0.0.0.0
+ENVIRONMENT=testnet
+
+# Example port config
+METAGRAPH_L0_PUBLIC_PORT=9100
+CURRENCY_L1_PUBLIC_PORT=9200
+DATA_L1_PUBLIC_PORT=9300
+
+# Optional seedlist
+METAGRAPH_L0_SEEDLIST_URL=https://example.com/seedlist.txt
+METAGRAPH_L0_SEEDLIST_NAME=seedlist.txt
+
+# Optional allowance list
+METAGRAPH_L0_ALLOWANCE_LIST_URL=https://example.com/allowance_list.txt
+METAGRAPH_L0_ALLOWANCE_LIST_NAME=allowance_list.txt
+
+# Peer IDs, keystore config, etc.
+...
+```
 
 ## ▶️ Starting the Service
 
